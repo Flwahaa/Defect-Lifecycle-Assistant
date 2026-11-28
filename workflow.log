@@ -1,0 +1,26 @@
+2026-11-18 11:35:01,666 INFO agent=QA defect=DEF-01
+2026-11-18 11:35:01,667 INFO agent=Triage defect=DEF-01
+2026-11-18 11:35:01,667 INFO agent=QA defect=DEF-02
+2026-11-18 11:35:01,667 INFO agent=Triage defect=DEF-02
+2026-11-18 11:35:01,668 INFO defect=DEF-02 route=qa_revision
+2026-11-18 11:35:01,668 INFO agent=QA defect=DEF-02
+2026-11-18 11:35:01,668 INFO agent=Triage defect=DEF-02
+2026-11-18 11:35:01,668 INFO defect=DEF-01 route=dev priority=P1
+2026-11-18 11:35:01,669 INFO defect=DEF-01 tool=read_transfer_log result=ok
+2026-11-18 11:35:01,669 INFO agent=Dev defect=DEF-01
+2026-11-18 11:36:29,282 INFO agent=QA defect=DEF-01
+2026-11-18 11:36:29,283 INFO agent=Triage defect=DEF-01
+2026-11-18 11:36:29,283 INFO agent=QA defect=DEF-02
+2026-11-18 11:36:29,285 INFO agent=Triage defect=DEF-02
+2026-11-18 11:36:29,285 INFO defect=DEF-02 route=qa_revision
+2026-11-18 11:36:29,286 INFO agent=QA defect=DEF-02
+2026-11-18 11:36:29,286 INFO agent=Triage defect=DEF-02
+2026-11-18 11:36:29,286 INFO defect=DEF-01 route=dev priority=P1
+2026-11-18 11:36:29,287 INFO defect=DEF-01 tool=read_transfer_log result=ok
+2026-11-18 11:36:29,287 INFO agent=Dev defect=DEF-01
+2026-11-18 11:36:55,940 INFO defect=DEF-01 status=ready_for_retest
+2026-11-18 11:37:39,059 INFO defect=DEF-01 retest=Failed request_version=1
+2026-11-18 12:01:13,382 INFO defect=DEF-01 status=Reopened
+2026-11-18 12:01:48,946 INFO defect=DEF-01 status=ready_for_retest
+2026-11-18 12:01:56,143 INFO defect=DEF-01 retest=Passed request_version=2
+2026-11-18 12:02:19,949 INFO defect=DEF-01 status=Closed
